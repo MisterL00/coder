@@ -1,6 +1,10 @@
 from others.test import sum, loop
 
 
+def funny():
+    print("Funny function called!")
+
+
 def main():
     a = 15
     b = 10

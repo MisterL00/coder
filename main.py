@@ -13,5 +13,6 @@ def main():
     )
     print("Funny")
 
+
 if __name__ == "__main__":
     main()

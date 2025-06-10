@@ -13,5 +13,12 @@ def main():
     )
     print("Funny")
 
+    print("Big number test: ", sum(1000000, 2000000))
+    a = 10000
+    b = 20000
+    print("Loop test: ", loop(a))
+    print("Loop test with large n: ", loop(100000))
+
+
 if __name__ == "__main__":
     main()

@@ -5,6 +5,10 @@ def funny():
     print("Funny function called!")
 
 
+def home():
+    print("Welcome to home")
+
+
 def main():
     a = 15
     b = 10

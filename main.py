@@ -11,7 +11,7 @@ def main():
     print(
         "You can use this code to test the functionality of the 'sum' and 'loop' functions from the 'test' module."
     )
-
+    print("Funny")
 
 if __name__ == "__main__":
     main()
